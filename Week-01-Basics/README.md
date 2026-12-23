@@ -16,3 +16,19 @@ Programs covering basic C programming concepts.
 4.Print Numbers in Sequential Order 
   CONCEPT: For loop. 
   EXPLANATION: We use a for loop to print numbers starting from 1 upto the number entered by the user. The loop continues as long as the condition is true.
+
+5. Sum of Natural Numbers
+   CONCEPT: For loop and accumulator variable.
+   EXPLANATION: We take a number n as input and use a loop to add all natural numbers from 1 to n. The sum variable stores the total after each iteration.
+
+6. Count Even Numbers
+   CONCEPT: For loop, if statement and modulus operator.
+   EXPLANATION: We use a loop to check every number from 1 to n. If a number is divisible by 2, we increase the count by 1. Finally, we display the total count of even numbers.
+
+7. Reverse Counting
+   CONCEPT: For loop and decrement operator.
+   EXPLANATION: We start the loop from the number entered by the user and decrease the value by 1 in every iteration until it reaches 1.
+
+8. Multiplication Table
+   CONCEPT: For loop and multiplication operator.
+   EXPLANATION: We take a number as input and use a loop to multiply it by numbers from 1 to 10. The result is displayed in each iteration.
