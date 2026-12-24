@@ -32,3 +32,19 @@ Programs covering basic C programming concepts.
 8. Multiplication Table
    CONCEPT: For loop and multiplication operator.
    EXPLANATION: We take a number as input and use a loop to multiply it by numbers from 1 to 10. The result is displayed in each iteration.
+
+9. Factorial of a Number
+   CONCEPT: Factorial is the product of all positive integers from 1 to n.
+   EXPLANATION: Initialized "fact = 1" and used a "for" loop to multiply each number with the previous result.
+
+10. Sum of Even Numbers
+    CONCEPT: Finding the sum of all even numbers from 1 to n.
+    EXPLANATION: Used the modulus operator ("%") to identify even numbers and added them to "sum" using a "for" loop.
+
+11. Count Digits in a Number
+    CONCEPT: Counting the total number of digits in a given number.
+    EXPLANATION: Used a "while" loop to count digits and integer division ("/10") to remove the last digit in each iteration.
+
+12. Reverse a Number
+    CONCEPT: Reversing the digits of a given number.
+    EXPLANATION: Used "%10" to extract the last digit and "/10" to remove it. Built the reversed number using "reverse = reverse * 10 + digit".
