@@ -48,3 +48,19 @@ Programs covering basic C programming concepts.
 12. Reverse a Number
     CONCEPT: Reversing the digits of a given number.
     EXPLANATION: Used "%10" to extract the last digit and "/10" to remove it. Built the reversed number using "reverse = reverse * 10 + digit".
+
+13. Product of Digits
+    CONCEPT: Calculates the multiplication of all digits of a number.
+    EXPLANATION: "% 10" extracts the last digit, "/ 10" removes it, and each digit is multiplied with the product variable.
+
+14. Palindrome Number
+    CONCEPT: Checks whether a number remains the same after reversing its digits.
+    EXPLANATION: The reverse of the number is calculated and compared with the original number. If both are equal, it is a palindrome.
+
+15. Prime Number
+    CONCEPT: Checks whether a number greater than 1 has exactly two factors: 1 and itself.
+    EXPLANATION: The number is divided by possible divisors. If no divisor other than 1 and itself is found, it is prime.
+
+16. Count Even and Odd Digits
+    CONCEPT: Counts the total number of even and odd digits in a given number.
+    EXPLANATION: Each digit is extracted using "% 10" and checked using "% 2". Separate counters are used for even and odd digits.
