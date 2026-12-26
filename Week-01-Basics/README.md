@@ -64,3 +64,19 @@ Programs covering basic C programming concepts.
 16. Count Even and Odd Digits
     CONCEPT: Counts the total number of even and odd digits in a given number.
     EXPLANATION: Each digit is extracted using "% 10" and checked using "% 2". Separate counters are used for even and odd digits.
+
+17. Sum of Digits
+    CONCEPT: Modulus (%) and integer division (/).
+    EXPLANATION: Extracts each digit using n%10 and adds it to sum until the number becomes zero.
+
+18. Frequency of a Digit
+    CONCEPT: Digit extraction and conditional counting.
+    EXPLANATION: Extracts each digit and compares it with the target digit. If both match, frequency increases by 1.
+
+19. Largest Digit
+    CONCEPT: Comparison using if condition.
+    EXPLANATION: Extracts each digit and compares it with the current largest digit. Updates the largest value whenever a bigger digit is found.
+
+20. Armstrong Number
+    CONCEPT: Digit counting, loops and exponent calculation.
+    EXPLANATION: Counts the digits, raises each digit to the power of the total digit count, and adds the results. If the sum equals the original number, it is an Armstrong number.
