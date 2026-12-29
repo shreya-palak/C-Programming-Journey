@@ -1,19 +1,19 @@
 Programs covering basic C programming concepts.
 
 
-1.Addition of Two Numbers 
+ 1.Addition of Two Numbers 
   CONCEPT: Variables, input and output. 
   EXPLANATION: First, we take two numbers as input from the user. Then we add them using the addition(+) operator and display their sum.
 
-2.Even or Odd Numbers
+ 2.Even or Odd Numbers
   CONCEPT: If-else statement and modulus operator.
   EXPLANATION: We use the modulus(%) operator to find the remainder when a number is divided by 2. If the remainder is 0, the number is even; otherwise, it is odd.
 
-3.Largest of Three Numbers 
+ 3.Largest of Three Numbers 
   CONCEPT: If-else-if statement and logical operators.
   EXPLANATION: We take three numbers as input and compare them using conditional statements to find the largest number.
 
-4.Print Numbers in Sequential Order 
+ 4.Print Numbers in Sequential Order 
   CONCEPT: For loop. 
   EXPLANATION: We use a for loop to print numbers starting from 1 upto the number entered by the user. The loop continues as long as the condition is true.
 
@@ -80,3 +80,19 @@ Programs covering basic C programming concepts.
 20. Armstrong Number
     CONCEPT: Digit counting, loops and exponent calculation.
     EXPLANATION: Counts the digits, raises each digit to the power of the total digit count, and adds the results. If the sum equals the original number, it is an Armstrong number.
+
+21. Frequency of Even Digits
+    CONCEPT: Digit extraction using "%" and "/" operators with "while" loop and conditional statements.
+    EXPLANATION: Extract each digit using "n%10" and check whether it is even using "digit%2==0". Increment the frequency whenever an even digit is found.
+
+22. Smallest Digit in a Number
+    CONCEPT: Digit extraction, comparison and conditional statements.
+    EXPLANATION: Initialize the smallest digit as 9. Extract each digit and compare it with the current smallest value. Update the value whenever a smaller digit is found.
+
+23. Perfect Number
+    CONCEPT: Divisibility, "for" loop and sum calculation.
+    EXPLANATION: Find all proper divisors of a number using the modulus operator. Add the divisors and compare their sum with the original number. If both are equal, the number is perfect.
+
+24. Power of a Number Without "pow()"
+    CONCEPT: Repeated multiplication using a "for" loop.
+    EXPLANATION: Initialize the power variable to 1 and multiply it by the base repeatedly for the number of times specified by the exponent. Display the final result.
