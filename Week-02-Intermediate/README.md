@@ -21,3 +21,27 @@
    CONCEPT: A number whose square ends with the number itself.
 
    EXPLANATION: Square the number, count its digits and compare the required last digits of the square with the original number.
+
+5. Count Prime Digits
+
+   CONCEPT: Digit extraction and conditional statements.
+
+   EXPLANATION: Extract each digit using "%10" and count the digits that are prime (2, 3, 5, 7).
+
+6. Sum of Prime Digits
+
+   CONCEPT: Modulus operator and accumulator.
+
+   EXPLANATION: Extract each digit, check whether it is prime, and add all prime digits to calculate their sum.
+
+7. Largest Prime Digit
+
+   CONCEPT: Conditional statements and comparison.
+
+   EXPLANATION: Extract each digit, identify prime digits and compare them to find the largest prime digit.
+
+8. Smallest Prime Digit
+
+   CONCEPT: Conditional statements and comparison.
+
+   EXPLANATION: Extract each digit, identify prime digits and compare them to find the smallest prime digit.
