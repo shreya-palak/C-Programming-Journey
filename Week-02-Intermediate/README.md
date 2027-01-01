@@ -45,3 +45,27 @@
    CONCEPT: Conditional statements and comparison.
 
    EXPLANATION: Extract each digit, identify prime digits and compare them to find the smallest prime digit.
+
+9. Count Digits Greater Than 5
+
+   CONCEPT: Digit extraction and conditional counting.
+
+   EXPLANATION: Extract each digit using "%10" and count the digits greater than 5 using an "if" condition.
+
+10. Sum of Even and Odd Digits
+
+    CONCEPT: Digit extraction and separate accumulators.
+
+    EXPLANATION: Extract each digit, check whether it is even or odd, and add it to the respective sum.
+
+11. Difference Between Largest and Smallest Digit
+
+    CONCEPT: Finding maximum and minimum digits.
+
+    EXPLANATION: Extract each digit and update the largest and smallest values. Calculate their difference after processing all digits.
+
+12. Perfect Square
+
+    CONCEPT: Using a loop and flag variable to check perfect squares.
+
+    EXPLANATION: Check whether any integer multiplied by itself equals the given number. Use a flag to record a match and determine the final result after the loop.
