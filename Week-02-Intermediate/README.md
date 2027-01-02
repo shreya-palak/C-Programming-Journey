@@ -69,3 +69,27 @@
     CONCEPT: Using a loop and flag variable to check perfect squares.
 
     EXPLANATION: Check whether any integer multiplied by itself equals the given number. Use a flag to record a match and determine the final result after the loop.
+
+13. Count Digits Divisible by 3
+
+    CONCEPT: Digit extraction and conditional counting.
+
+    EXPLANATION: Extract each digit using "%10" and count the digits that are divisible by 3 using an "if" condition.
+
+14. Product of Odd Digits
+
+    CONCEPT: Digit extraction and multiplication accumulator.
+
+    EXPLANATION: Extract each digit, check whether it is odd, and multiply all odd digits. Use a flag to identify when no odd digit is found.
+
+15. Count Factors of a Number
+
+    CONCEPT: Loops, divisibility and factor counting.
+
+    EXPLANATION: Check every integer from 1 to n. If n is divisible by the current integer, increase the factor count.
+
+16. Harshad Number
+
+    CONCEPT: Digit sum and divisibility.
+
+    EXPLANATION: Calculate the sum of all digits and check whether the original number is completely divisible by that sum.
